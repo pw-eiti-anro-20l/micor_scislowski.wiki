@@ -1,1 +1,1 @@
-Welcome to the micor_scislowski wiki!
+Tu znajdują się opisy projektów laboratoryjnych z przedmiotu ANRO. Po prawej stronie możesz wybrać interesujący Cię projekt.
