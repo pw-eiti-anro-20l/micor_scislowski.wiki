@@ -19,6 +19,7 @@ Aby uruchomić program należy:
 - użyć odpowiedniego polecenia _source_,
 - uruchomić plik .launch używając polecenia _roslaunch turtle turtle.launch_.
 
-3. Opis struktury systemu3
+3. Opis struktury systemu
 
 Schemat systemu wygląda następująco:
+![](https://github.com/pw-eiti-anro-20l/micor_scislowski/blob/master/graf_zolw.jpg?raw=true)
