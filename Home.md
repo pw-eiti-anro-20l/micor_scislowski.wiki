@@ -19,7 +19,6 @@ Aby uruchomić program należy:
 - użyć odpowiedniego polecenia _source_,
 - uruchomić plik .launch używając polecenia _roslaunch turtle turtle.launch_.
 
-3. Opis struktury systemu
+3. Opis struktury systemu3
 
 Schemat systemu wygląda następująco:
-![](https://drive.google.com/file/d/1MWa7L90nvVvy4xBB77rW8bapHUCiXtzR/view?usp=sharing)
