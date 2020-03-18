@@ -22,3 +22,4 @@ Aby uruchomić program należy:
 3. Opis struktury systemu
 
 Schemat systemu wygląda następująco:
+![](https://drive.google.com/file/d/1MWa7L90nvVvy4xBB77rW8bapHUCiXtzR/view?usp=sharing)
