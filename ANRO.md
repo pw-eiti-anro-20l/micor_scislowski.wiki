@@ -1,1 +1,0 @@
-Tutaj znajdują się opisy projektów laboratoryjnych z przedmiotu ANRO.
