@@ -1,0 +1,15 @@
+1. Pliki źródłowe
+
+1.1 Do programu wizualizującego manipulator napisano 6 plików: _transformation.py_, który odpowiada za przekształcenie wartości podanych w notacji D-H na reprezentację adekwatną dla URDF, _MD-H_wartosci_, w którym znajdują się parametry notacji D-H, _fixed.urdf_, który odpowiada za model robota ze sztywnymi złączami, _movable.urdf_, który odpowiada za model robota z poruszającymi się złączami, _fixed.launch_, który odpowiada za uruchomienie programu wizualizacyjnego dla robota z _fixed.urdf_ oraz _movable.launch_, który uruchamia program wizualizacyjny dla robota z _movable.urdf_. Cały program znajduje się w pakiecie nazwanym _wizualizacja_robota_.
+
+1.2 W pliku _transformation.py_ zostały napisane trzy funkcje.
+
+Pierwsza, _getParams()_, odpowiada za odczytanie i zwrócenie parametrów notacji D-H znajdujących się w pliku _MD-H_wartosci.json_.
+
+Druga, _setParams()_, zapisuje do pliku _urdf_wartosci.yaml_ wartości przekształceń dla odpowiednich złącz oraz członów.
+
+Trzecia, _transformation()_, przekształca wartości otrzymane z funkcji _getParam()_ tak, aby były zgodne dla URDF oraz zapisuje je przy pomocy funkcji _setParams()_.
+
+1.3 W pliku _MD-H_wartosci.json_ znajdują się przykładowe wartości zapisane w notacji D-H w kolejności: a, d, alpha, theta.
+
+1.4 W plikach _fixed.urdf_ oraz _movable.urdf_ znajduje się opis manipulatora, który składa się z czterech członów oraz trzech złącz. Pierwszy człon to nieruchoma podstawa. Do niej przyłączone są kolejno dwa człony mogące się obracać. Na końcu przyłączone jest nieruchome narzędzie. Znajduje się tam również opisanie kolorów oraz pobranie parametrów początkowych. W drugim z plików jest także opis poruszania się złącz.
