@@ -13,3 +13,5 @@ Trzecia, _transformation()_, przekształca wartości otrzymane z funkcji _getPar
 1.3 W pliku _MD-H_wartosci.json_ znajdują się przykładowe wartości zapisane w notacji D-H w kolejności: a, d, alpha, theta.
 
 1.4 W plikach _fixed.urdf_ oraz _movable.urdf_ znajduje się opis manipulatora, który składa się z czterech członów oraz trzech złącz. Pierwszy człon to nieruchoma podstawa. Do niej przyłączone są kolejno dwa człony mogące się obracać. Na końcu przyłączone jest nieruchome narzędzie. Znajduje się tam również opisanie kolorów oraz pobranie parametrów początkowych. W drugim z plików jest także opis poruszania się złącz.
+
+1.5 W plikach _fixed.launch_ oraz _movable.launch_ zostają pobrane, do serwera, parametry początkowe z pliku _urdf_wartosci.yaml_ oraz uruchamiają się dwa węzły, _robot_state_publisher_ i _rviz_, odpowiedzialne za wizualizację robota. W drugim z plików uruchamia się również węzeł _joint_state_publisher_, który odpowiada za poruszanie robotem.
