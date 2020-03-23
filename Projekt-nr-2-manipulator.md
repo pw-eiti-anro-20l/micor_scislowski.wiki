@@ -26,3 +26,13 @@ Aby uruchomić program należy:
 - przejść do katalogu zawirającego plik _transformation.py_,
 - użyć polecenia _python transformation.py_
 - uruchomić plik .launch używając polecenia _roslaunch wizualizacja_manipulatora fixed.launch model:=urdf/fixed.urdf_ lub polecenia _roslaunch wizualizacja_manipulatora movable.launch model:=urdf/movable.urdf_.
+
+3. Opis struktury systemu
+
+3.1 Schemat systemu dla robota o sztywnych złączach wygląda następująco:
+![](https://github.com/pw-eiti-anro-20l/micor_scislowski/blob/master/wizualizacja_manipulatora/fixed_graph.png?raw=true)
+System składa się z dwóch węzłów, jeden odpowiada za model robota, a drugi go wizualizuje. Węzeł zajmujący się modelem wysyła wiadomość na temacie _tf_ do drugiego węzła.
+
+Schemat systemu dla robota o ruchomych złączach wygląda następująco:
+![](https://github.com/pw-eiti-anro-20l/micor_scislowski/blob/master/wizualizacja_manipulatora/movable_graph.png?raw=true)
+System składa się z trzech węzłów, jeden odpowiada za poruszanie członami manipulatora, drugi za model robota, a trzeci go wizualizuje. Węzeł zajmujący się poruszaniem członami wysyła wiadomość na temacie _joint_states_ do węzła zajmującego się modelem. Ten z kolei wysyła wiadomość na temacie _tf_ do trzeciego węzła, który aktualizuje i wizualizuje robota.
