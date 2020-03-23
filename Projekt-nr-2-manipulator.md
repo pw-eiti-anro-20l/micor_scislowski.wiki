@@ -15,3 +15,14 @@ Trzecia, _transformation()_, przekształca wartości otrzymane z funkcji _getPar
 1.4 W plikach _fixed.urdf_ oraz _movable.urdf_ znajduje się opis manipulatora, który składa się z czterech członów oraz trzech złącz. Pierwszy człon to nieruchoma podstawa. Do niej przyłączone są kolejno dwa człony mogące się obracać. Na końcu przyłączone jest nieruchome narzędzie. Znajduje się tam również opisanie kolorów oraz pobranie parametrów początkowych. W drugim z plików jest także opis poruszania się złącz.
 
 1.5 W plikach _fixed.launch_ oraz _movable.launch_ zostają pobrane, do serwera, parametry początkowe z pliku _urdf_wartosci.yaml_ oraz uruchamiają się dwa węzły, _robot_state_publisher_ i _rviz_, odpowiedzialne za wizualizację robota. W drugim z plików uruchamia się również węzeł _joint_state_publisher_, który odpowiada za poruszanie robotem.
+
+2. Uruchomienie programu
+
+Aby uruchomić program należy:
+- pobrać repozytorium i umieścić je w przestrzeni roboczej ROS w katalogu src,
+- w oknie konsoli uruchomić _roscore_,
+- w oknie nowej konsoli przejść do przestrzeni roboczej,
+- użyć odpowiedniego polecenia _source_,
+- przejść do katalogu zawirającego plik _transformation.py_,
+- użyć polecenia _python transformation.py_
+- uruchomić plik .launch używając polecenia _roslaunch wizualizacja_manipulatora fixed.launch model:=urdf/fixed.urdf_ lub polecenia _roslaunch wizualizacja_manipulatora movable.launch model:=urdf/movable.urdf_.
