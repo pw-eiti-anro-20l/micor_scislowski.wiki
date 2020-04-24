@@ -21,7 +21,7 @@ Aby uruchomić program należy:
 - użyć odpowiedniego polecenia _source_,
 - uruchomić plik .launch używając polecenia _roslaunch kinematyka_prosta all.launch model:=urdf/movable.urdf_,
 - w oknie programu _RViz_ przejść do menu _File_, a następnie wybrać opcję _Open Config_,
-- w otwartym oknie wybrać plik _kinematyka_prosta.rviz_ zanjdujący się w pakiecie.
+- w otwartym oknie wybrać plik _kinematyka_prosta.rviz_ znajdujący się w pakiecie.
 
 3. Opis struktury systemu
 
