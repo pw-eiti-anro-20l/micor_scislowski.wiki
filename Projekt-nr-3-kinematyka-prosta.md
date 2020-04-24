@@ -12,7 +12,7 @@ Trzecia, _transformation()_, przekształca wartości otrzymane z funkcji _getPar
 
 1.3 W pliku _bounds.json_ znajdują się ograniczenia nałożone na robota.
 
-1.4 W plikach _fixed.launch_ oraz _movable.launch_ zostają pobrane, do serwera, parametry początkowe z pliku _urdf_wartosci.yaml_ oraz uruchamiają się dwa węzły, _robot_state_publisher_ i _rviz_, odpowiedzialne za wizualizację robota. W drugim z plików uruchamia się również węzeł _joint_state_publisher_, który odpowiada za poruszanie robotem.
+1.4 W plikach _non_kdl.launch_ oraz _kdl.launch_ zostają pobrane, do serwera, parametry początkowe z pliku _urdf_wartosci.yaml_ oraz uruchamiają się dwa węzły, odpowiednio _NONKDL_DKIN_ i _rviz_, bądź _KDL_DKIN_ i _rviz_, odpowiedzialne za wizualizację końcówki robota. W pliku _all.launch_ również zostają pobrane parametry początkowe oraz uruchomione trzy węzły, _NONKDL_DKIN_, _KDL_DKIN_ oraz _rviz_. Dzięki nim zostaje zwizualizowany robot i jego końcówka.
 
 2. Uruchomienie programu
 
