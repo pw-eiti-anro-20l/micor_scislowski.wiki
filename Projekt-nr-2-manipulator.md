@@ -1,6 +1,6 @@
 1. Pliki źródłowe
 
-1.1 Do programu wizualizującego manipulator napisano 6 plików: _transformation.py_, który odpowiada za przekształcenie wartości podanych w notacji D-H na reprezentację adekwatną dla URDF, _MD-H_wartosci_, w którym znajdują się parametry notacji D-H, _fixed.urdf_, który odpowiada za model robota ze sztywnymi złączami, _movable.urdf_, który odpowiada za model robota z poruszającymi się złączami, _fixed.launch_, który odpowiada za uruchomienie programu wizualizacyjnego dla robota z _fixed.urdf_ oraz _movable.launch_, który uruchamia program wizualizacyjny dla robota z _movable.urdf_. Cały program znajduje się w pakiecie nazwanym _wizualizacja_robota_.
+1.1 Do programu wizualizującego manipulator napisano 6 plików: _transformation.py_, który odpowiada za przekształcenie wartości podanych w notacji D-H na reprezentację adekwatną dla URDF, _MD-H_wartosci.json_, w którym znajdują się parametry notacji D-H, _fixed.urdf_, który odpowiada za model robota ze sztywnymi złączami, _movable.urdf_, który odpowiada za model robota z poruszającymi się złączami, _fixed.launch_, który odpowiada za uruchomienie programu wizualizacyjnego dla robota z _fixed.urdf_ oraz _movable.launch_, który uruchamia program wizualizacyjny dla robota z _movable.urdf_. Cały program znajduje się w pakiecie nazwanym _wizualizacja_robota_.
 
 1.2 W pliku _transformation.py_ zostały napisane trzy funkcje.
 
