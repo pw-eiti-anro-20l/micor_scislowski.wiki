@@ -27,3 +27,9 @@ Aby uruchomić program należy:
 
 Schemat systemu dla kinematyki prostej bez użycia biblioteki PyKDL wygląda następująco:
 ![](https://raw.githubusercontent.com/pw-eiti-anro-20l/micor_scislowski/master/kinematyka_prosta/nonkdl_graph.bmp)
+
+Schemat systemu dla kinematyki prostej z użyciem biblioteki PyKDL wygląda następująco:
+![](https://raw.githubusercontent.com/pw-eiti-anro-20l/micor_scislowski/master/kinematyka_prosta/kdl_graph.bmp)
+
+Schemat systemu dla kinematyki prostej z użyciem wszystkich węzłów wygląda następująco:
+![](https://raw.githubusercontent.com/pw-eiti-anro-20l/micor_scislowski/master/kinematyka_prosta/graph_all.bmp)
