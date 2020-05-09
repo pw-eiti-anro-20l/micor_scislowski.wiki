@@ -1,6 +1,6 @@
 1. Pliki źródłowe
 
-1.1 Do programu liczącego interpolację napisano 4 pliki: _jint.py_ oraz _oint.py_, które odpowiadają za liczenie interpolacji, odpowiednio dla robota i układu współrzędnych oraz _jcmd.py_ i _ocmd.py_, które odpowiadają za przeprowadzenie serwisu interpolacji. Cały program znajduje się w pakiecie nazwanym _interpolacja_. Są tam również pliki o nazwach _interpolacja_robota.rviz_ oraz _interpolacja_ukladu.rviz_, odpowiedzialne za odpowiednie ustawienie programu _RViz_ oraz pliki z pakietu _kinematyka_prosta_.
+1.1 Do programu liczącego interpolację napisano 6 plików: _jint.py_ oraz _oint.py_, które odpowiadają za liczenie interpolacji, odpowiednio dla robota i układu współrzędnych, _jcmd.py_ i _ocmd.py_, które odpowiadają za przeprowadzenie serwisu interpolacji oraz _jint.launch_ i _oint.launch_, które odpowiadają za uruchomienie całego systemu. Cały program znajduje się w pakiecie nazwanym _interpolacja_. Są tam również pliki o nazwach _interpolacja_robota.rviz_ oraz _interpolacja_ukladu.rviz_, odpowiedzialne za odpowiednie ustawienie programu _RViz_ oraz pliki z pakietu _kinematyka_prosta_.
 
 1.2 W plikach _jint.py_ oraz _oint.py_ zostało napisanych po 5 funkcji.
 
