@@ -1,10 +1,26 @@
 1. Pliki źródłowe
 
-1.1 Do programu liczącego interpolację napisano 4 pliki: _jint.py_ oraz _oint.py_, które odpowiadają za liczenie interpolacji, odpowiednio dla robota i układu współrzędnych oraz _jcmd.py_ i _ocmd_, które odpowiadają za przeprowadzenie serwisu interpolacji. Cały program znajduje się w pakiecie nazwanym _interpolacja_. Są tam również pliki o nazwach _interpolacja_robota.rviz_ oraz _interpolacja_ukladu.rviz_, odpowiedzialne za odpowiednie ustawienie programu _RViz_ oraz pliki z pakietu _kinematyka_prosta_.
+1.1 Do programu liczącego interpolację napisano 4 pliki: _jint.py_ oraz _oint.py_, które odpowiadają za liczenie interpolacji, odpowiednio dla robota i układu współrzędnych oraz _jcmd.py_ i _ocmd.py_, które odpowiadają za przeprowadzenie serwisu interpolacji. Cały program znajduje się w pakiecie nazwanym _interpolacja_. Są tam również pliki o nazwach _interpolacja_robota.rviz_ oraz _interpolacja_ukladu.rviz_, odpowiedzialne za odpowiednie ustawienie programu _RViz_ oraz pliki z pakietu _kinematyka_prosta_.
 
-1.2 W plikach _non_kdl.py_ oraz _kdl.py_ zostały napisane dwie funkcje.
+1.2 W plikach _jint.py_ oraz _oint.py_ zostało napisanych po 5 funkcji.
 
+Pierwsza, _hadleInterpolation(data)_, odpowiada za wczytanie danych do interpolacji oraz za samą interpolację.
 
+Druga, _interpolation(first, last, time, current_time, style)_, odpowiada za sprawdzenie rodzaju interpolacji.
+
+Trzecia, _simpleInterpolation(first, last, time, current_time)_, odpowiada za przeliczenie prostej interpolacji.
+
+Czwarta, _complexInterpolation(first, last, time, current_time)_, odpowiada za przeliczenie złożonej interpolacji.
+
+Piąta, _jointPublisher()_ lub odpowiednio _transformationPublisher()_ odpowiada za inicjalizację węzła oraz publikowanie interpolacji.
+
+1.3 W plikach _jcmd.py_ oraz _ocmd.py_ zostało napisane po jednej funkcji. Odpowiada ona za rozpoczęcie usługi interpolacji oraz zwrócenie skuteczności jej wykonania. 
+
+Plik _jcmd.py_ przyjmuje następujące argumenty: położenie pierwszego złącza, położenie drugiego złącza, położenie trzeciego złącza, czas na osiągnięcie pozycji, typ interpolacji, czyli simple bądź complex. 
+
+Plik _ocmd.py_ przyjmuje następujące argumenty: translację wzdłuż osi x, translację wzdłuż osi y, translację wzdłuż osi z, rotację wzdłuż osi x, rotację wzdłuż osi y, rotację wzdłuż osi z, czas na osiągnięcie pozycji, typ interpolacji, czyli simple bądź complex.
+
+1.4 W pliku _jint.launch_ zostają uruchomione węzły _jint_, _robot_state_publisher_ oraz _rviz_, które są odpowiedzialne za wizualizację robota i interpolację trajektorii jego ruchu. W pliku _oint.launch_ zostają uruchomione węzły _oint_ oraz _rviz_, które są odpowiedzialne za wizualizację układu współrzędnych oraz interpolację jego trajektorii.
 
 2. Uruchomienie programu
 
