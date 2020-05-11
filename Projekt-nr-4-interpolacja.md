@@ -16,9 +16,9 @@ Piąta, _jointPublisher()_ lub odpowiednio _transformationPublisher()_ odpowiada
 
 1.3 W plikach _jcmd.py_ oraz _ocmd.py_ zostało napisane po jednej funkcji. Odpowiada ona za rozpoczęcie usługi interpolacji oraz zwrócenie skuteczności jej wykonania. 
 
-Plik _jcmd.py_ przyjmuje następujące argumenty: położenie pierwszego złącza, położenie drugiego złącza, położenie trzeciego złącza, czas na osiągnięcie pozycji, typ interpolacji, czyli simple bądź complex. 
+Plik _jcmd.py_ przyjmuje następujące argumenty: położenie pierwszego złącza, położenie drugiego złącza, położenie trzeciego złącza, czas na osiągnięcie pozycji, typ interpolacji, **czyli simple bądź complex**. 
 
-Plik _ocmd.py_ przyjmuje następujące argumenty: translację wzdłuż osi x, translację wzdłuż osi y, translację wzdłuż osi z, rotację wzdłuż osi x, rotację wzdłuż osi y, rotację wzdłuż osi z, czas na osiągnięcie pozycji, typ interpolacji, czyli simple bądź complex.
+Plik _ocmd.py_ przyjmuje następujące argumenty: translację wzdłuż osi x, translację wzdłuż osi y, translację wzdłuż osi z, rotację wzdłuż osi x, rotację wzdłuż osi y, rotację wzdłuż osi z, czas na osiągnięcie pozycji, typ interpolacji, **czyli simple bądź complex**.
 
 1.4 W pliku _jint.launch_ zostają uruchomione węzły _jint_, _robot_state_publisher_ oraz _rviz_, które są odpowiedzialne za wizualizację robota i interpolację trajektorii jego ruchu. W pliku _oint.launch_ zostają uruchomione węzły _oint_ oraz _rviz_, które są odpowiedzialne za wizualizację układu współrzędnych oraz interpolację jego trajektorii.
 
