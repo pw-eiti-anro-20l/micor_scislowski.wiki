@@ -22,7 +22,9 @@ Aby uruchomić program należy:
 - uruchomić plik .launch używając polecenia _roslaunch kinematyka_odwrotna inv_kin.launch_,
 - w oknie programu _RViz_ przejść do menu _File_, a następnie wybrać opcję _Open Config_,
 - w otwartym oknie wybrać odpowiednio plik _kinematyka_odwrotna.rviz_ znajdujący się w pakiecie,
-- w oknie nowej konsoli podać parametry interpolacji odpowiednio komendą _rosrun kinematyka_odwrotna scripts/ocmd.py x y z qx qy qz time style_.
+- w oknie nowej konsoli podać parametry interpolacji odpowiednio komendą _rosrun kinematyka_odwrotna scripts/ocmd.py x y z qx qy qz time style_, _rosrun kinematyka_odwrotna scripts/ocmd.py x y time style_ lub _rosrun kinematyka_odwrotna scripts/ocmd.py x y style_.
+
+Pierwsza z funkcji przeprowadza interpolację, druga ruch po prostokącie, a trzecia ruch po elipsie.
 
 3. Opis struktury systemu
 
